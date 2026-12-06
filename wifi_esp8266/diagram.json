@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "author": "Grupo de trabajo 1 - B04",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 67.33, "left": 3.33, "attrs": {} },
+    { "type": "board-esp-01", "id": "atmodem", "top": -14.66, "left": 176.5, "attrs": {} }
+  ],
+  "connections": [
+    [ "atmodem:TX", "uno:2", "green", [] ],
+    [ "atmodem:RX", "uno:3", "blue", [] ],
+    [ "uno:GND.1", "atmodem:GND", "black", [] ],
+    [ "uno:3.3V", "atmodem:VCC", "red", [] ]
+  ],
+  "dependencies": {}
+}
