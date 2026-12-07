@@ -35,6 +35,7 @@ A single ESP32 DevKit, no external parts. The Serial Monitor goes over USB (UART
 ## Evidence
 
 - `evidencias/serial_log.txt`: raw Serial Monitor output of the ten-command run (S, C, S, X, C, I, S, X, D, I). Both sends got `HTTP/1.1 200 OK`; the board received IP `10.10.0.2`.
+- `evidencias/fig2_wokwi_circuit.png` and `evidencias/fig3_serial_monitor.png`: screenshots of the circuit and the Serial Monitor.
 - Live simulation: <https://wokwi.com/projects/482702651805329409>
 
 ## Limits
