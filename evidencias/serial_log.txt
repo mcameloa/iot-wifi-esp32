@@ -1,0 +1,32 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+Listo. Comandos: C=conectar, I=estado, S=enviar, D=desconectar
+Error: sin enlace Wi-Fi. Use C primero.
+Conectando a Wokwi-GUEST...
+.........
+Conectado. IP: 10.10.0.2
+Abriendo TCP a httpbin.org:80
+Respuesta del servidor: HTTP/1.1 200 OK
+
+Conexion cerrada.
+Comando invalido: 'X'. Use C, I, S o D. El estado del enlace no cambia.
+Ya hay conexion Wi-Fi.
+
+Estado del enlace Wi-Fi: CONECTADO
+Abriendo TCP a httpbin.org:80
+Respuesta del servidor: HTTP/1.1 200 OK
+
+Conexion cerrada.
+Comando invalido: 'X'. Use C, I, S o D. El estado del enlace no cambia.
+Enlace Wi-Fi cerrado.
+
+Estado del enlace Wi-Fi: DESCONECTADO
