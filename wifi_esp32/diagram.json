@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "author": "Grupo B04",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} }
+  ],
+  "connections": [],
+  "serialMonitor": { "display": "always", "newline": "lf" },
+  "dependencies": {}
+}
